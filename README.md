@@ -1,6 +1,6 @@
 # Project Silicium — Redmi Note 8 Pro
 
-<img align="right" width="330" src="https://i01.appmifile.com/webfile/globalimg/7/980818E6-5BF7-2ACB-8EA4-EE4CE145B40F.png" alt="Xiaomi Redmi Note 8 Pro — front and rear views">
+<img align="right" width="220" src="https://handingo.de/cdn/shop/files/48204-Redmi-Note-8-Pro-Forest-Green-FrontBack_d8164550-1144-4553-a138-430c903a2b5b.jpg?v=1755538279&amp;width=1080" alt="Redmi Note 8 Pro — front screen and back panel">
 
 UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 
@@ -28,54 +28,64 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 
 ## OS status
 
-### Windows
-
-> [!CAUTION]
-> Only Windows PE (WinPE) boots.
-
-| Feature | Description | State |
-| --- | --- | :---: |
-| Display | | ✅ |
-| CPU | | ❔ |
-| Touchscreen | | ❌ |
-| Internal Storage | | ❌ |
-| Side Buttons | | ❌ |
-| Sensors | | ❌ |
-| Battery | | ❌ |
-| USB | | ❌ |
-| Charging | | ❌ |
-| Wireless | | ❌ |
-| Speakers | | ❌ |
-| Microphone | | ❌ |
-| GPU | | ❌ |
-| Flashlight | | ❌ |
-| Camera | | ❌ |
-| Vibration | | ❌ |
-
-### Linux
-
-> [!IMPORTANT]
-> Only the Linux installer boots.
-
-| Feature | Description | State |
-| --- | --- | :---: |
-| Display | | ✅ |
-| CPU | | ❔ |
-| Touchscreen | | ❌ |
-| Internal Storage | | ❌ |
-| Side Buttons | | ❌ |
-| Sensors | | ❌ |
-| Battery | | ❌ |
-| USB | | ❌ |
-| Charging | | ❌ |
-| Wireless | | ❌ |
-| Speakers | | ❌ |
-| Microphone | | ❌ |
-| GPU | | ❌ |
-| Flashlight | | ❌ |
-| Camera | | ❌ |
-| Vibration | | ❌ |
+<table>
+<thead>
+<tr><th width="50%">Windows</th><th width="50%">Linux</th></tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top" width="50%">
+<blockquote><strong>⚠️ Caution</strong><p>Only Windows PE (WinPE) boots.</p></blockquote>
+<table>
+<thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>Display</td><td></td><td align="center">✅</td></tr>
+<tr><td>CPU</td><td></td><td align="center">❔</td></tr>
+<tr><td>Touchscreen</td><td></td><td align="center">❌</td></tr>
+<tr><td>Internal Storage</td><td></td><td align="center">❌</td></tr>
+<tr><td>Side Buttons</td><td></td><td align="center">❌</td></tr>
+<tr><td>Sensors</td><td></td><td align="center">❌</td></tr>
+<tr><td>Battery</td><td></td><td align="center">❌</td></tr>
+<tr><td>USB</td><td></td><td align="center">❌</td></tr>
+<tr><td>Charging</td><td></td><td align="center">❌</td></tr>
+<tr><td>Wireless</td><td></td><td align="center">❌</td></tr>
+<tr><td>Speakers</td><td></td><td align="center">❌</td></tr>
+<tr><td>Microphone</td><td></td><td align="center">❌</td></tr>
+<tr><td>GPU</td><td></td><td align="center">❌</td></tr>
+<tr><td>Flashlight</td><td></td><td align="center">❌</td></tr>
+<tr><td>Camera</td><td></td><td align="center">❌</td></tr>
+<tr><td>Vibration</td><td></td><td align="center">❌</td></tr>
+</tbody>
+</table>
+</td>
+<td valign="top" width="50%">
+<blockquote><strong>ℹ️ Important</strong><p>Only the Linux installer boots.</p></blockquote>
+<table>
+<thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>Display</td><td></td><td align="center">✅</td></tr>
+<tr><td>CPU</td><td></td><td align="center">❔</td></tr>
+<tr><td>Touchscreen</td><td></td><td align="center">❌</td></tr>
+<tr><td>Internal Storage</td><td></td><td align="center">❌</td></tr>
+<tr><td>Side Buttons</td><td></td><td align="center">❌</td></tr>
+<tr><td>Sensors</td><td></td><td align="center">❌</td></tr>
+<tr><td>Battery</td><td></td><td align="center">❌</td></tr>
+<tr><td>USB</td><td></td><td align="center">❌</td></tr>
+<tr><td>Charging</td><td></td><td align="center">❌</td></tr>
+<tr><td>Wireless</td><td></td><td align="center">❌</td></tr>
+<tr><td>Speakers</td><td></td><td align="center">❌</td></tr>
+<tr><td>Microphone</td><td></td><td align="center">❌</td></tr>
+<tr><td>GPU</td><td></td><td align="center">❌</td></tr>
+<tr><td>Flashlight</td><td></td><td align="center">❌</td></tr>
+<tr><td>Camera</td><td></td><td align="center">❌</td></tr>
+<tr><td>Vibration</td><td></td><td align="center">❌</td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
-Phone image: [Xiaomi — Redmi Note 8 Pro](https://www.mi.com/in/redmi-note-8-pro/).
+meow :>
