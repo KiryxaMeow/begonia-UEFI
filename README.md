@@ -10,19 +10,27 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 
 **Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed
 
-### UEFI status
-
-| Feature | Description | State |
-| --- | --- | :---: |
-| Display | | ✅ |
-| Internal Storage | | ❔ |
-| Side Buttons | | ✅ |
-| USB Host Mode | | ❌ |
-| USB Device Mode | | ❌ |
-| USB Power Delivery | | ❌ |
-| SD Card | | ✅ |
-| Windows Boot | Windows PE only | ✅ |
-| Linux Boot | Installer only | ✅ |
+<table>
+<thead><tr><th>UEFI status</th></tr></thead>
+<tbody>
+<tr><td valign="top">
+<table>
+<thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>Display</td><td></td><td align="center">✅</td></tr>
+<tr><td>Internal Storage</td><td></td><td align="center">❔</td></tr>
+<tr><td>Side Buttons</td><td></td><td align="center">✅</td></tr>
+<tr><td>USB Host Mode</td><td></td><td align="center">❌</td></tr>
+<tr><td>USB Device Mode</td><td></td><td align="center">❌</td></tr>
+<tr><td>USB Power Delivery</td><td></td><td align="center">❌</td></tr>
+<tr><td>SD Card</td><td></td><td align="center">✅</td></tr>
+<tr><td>Windows Boot</td><td>Windows PE only</td><td align="center">✅</td></tr>
+<tr><td>Linux Boot</td><td>Installer only</td><td align="center">✅</td></tr>
+</tbody>
+</table>
+</td></tr>
+</tbody>
+</table>
 
 <br clear="right">
 
