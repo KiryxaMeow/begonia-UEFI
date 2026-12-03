@@ -1,6 +1,6 @@
 # Project Silicium — Redmi Note 8 Pro
 
-<img align="right" width="220" src="https://handingo.de/cdn/shop/files/48204-Redmi-Note-8-Pro-Forest-Green-FrontBack_d8164550-1144-4553-a138-430c903a2b5b.jpg?v=1755538279&amp;width=1080" alt="Redmi Note 8 Pro — front screen and back panel">
+<img align="right" width="220" src="https://i01.appmifile.com/webfile/globalimg/7/980818E6-5BF7-2ACB-8EA4-EE4CE145B40F.png" alt="Xiaomi Redmi Note 8 Pro — front and rear views">
 
 UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 
