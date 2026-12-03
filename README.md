@@ -10,7 +10,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 
 **Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed
 
-## UEFI status
+### UEFI status
 
 | Feature | Description | State |
 | --- | --- | :---: |
