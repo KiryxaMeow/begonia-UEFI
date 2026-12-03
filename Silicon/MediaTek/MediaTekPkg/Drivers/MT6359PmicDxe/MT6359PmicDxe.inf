@@ -1,0 +1,27 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = MT6359PmicDxe
+  FILE_GUID = E9E61F7D-839A-4C1A-B197-C41E84D70627
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT = InitPmic
+
+[Sources]
+  MT6359PmicDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MediaTekPkg/MediaTekPkg.dec
+
+[LibraryClasses]
+  BaseLib
+  DebugLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Protocols]
+  gMediaTekPmicWrapperProtocolGuid
+  gMediaTekPmicProtocolGuid
+
+[Depex]
+  gMediaTekPmicWrapperProtocolGuid

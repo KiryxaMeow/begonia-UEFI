@@ -1,0 +1,31 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = BegoniaEfiLoader
+  FILE_GUID = B18C65B1-9227-4D7C-89F6-78D4454A24BE
+  MODULE_TYPE = UEFI_APPLICATION
+  VERSION_STRING = 1.0
+  ENTRY_POINT = UefiMain
+[Sources]
+  EfiLoader.c
+  StorageDiagnostics.c
+  StorageDiagnostics.h
+  MemoryDiagnostics.c
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  begoniaPkg/begonia.dec
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+  UefiBootManagerLib
+  DevicePathLib
+  MemoryAllocationLib
+  BaseMemoryLib
+[Protocols]
+  gEfiBlockIoProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+  gEfiDiskIoProtocolGuid
+  gEfiDriverBindingProtocolGuid
+  gEfiLoadedImageProtocolGuid
+  gEfiUnicodeCollation2ProtocolGuid

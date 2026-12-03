@@ -1,0 +1,313 @@
+{
+  "purpose": "Begonia port overlay for an existing Mu-Silicium repository; excludes README files",
+  "source_commit": "44f6c98f76d7e9c0b8458461ce9d5b8b0985f1fc",
+  "mu_basecore_commit": "64f478939955e45faa632c160ae2a75a5ff7ef7f",
+  "port_files": [
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/AcpiTables.inf",
+      "sha256": "8755391c3c443b5054fad58207c49aec54ebaba42c154a123e923585063863aa"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/APIC.aml",
+      "sha256": "94e7872794bb7c488e4157872da71e5434c72d000449ad581c6961d1c31931ba"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/DSDT.aml",
+      "sha256": "4926626a25d1e58e7a32556407136cca5ce5a2d8973f42e653d1f991e4cb8294"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/DSDT.asl",
+      "sha256": "bbb1e961018024777f73d0d2088b461aaf020e413833f160ede79a92e197a357"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/FACP.aml",
+      "sha256": "f0f404a5b20507a556fe61e065bfe0666d516f3f1d5d093c2af8941c56521ea8"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/AcpiTables/GTDT.aml",
+      "sha256": "57cc671e69c53a0a6b0d0aea6e675e3cc91ad6763daeff0744fc739242d546cf"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Applications/EfiLoader/EfiLoader.c",
+      "sha256": "a7c98414da847f98f606f8fac4c72e0cc0c284a694d72b4c857f6744e8b17adb"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Applications/EfiLoader/EfiLoader.inf",
+      "sha256": "a351160be99e4c8efe89bd9ba8584bdb7f6f22c1afdd28fa574a0924f8a63eb3"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Applications/EfiLoader/MemoryDiagnostics.c",
+      "sha256": "2d3ce702bf583f214654da99ee439a882735a5be20ed28c9eec2ed32d228cafb"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Applications/EfiLoader/StorageDiagnostics.c",
+      "sha256": "0690eead5a0e07612f56a6b5c7ca4c27d84c144c659a866c26a42353dc0c24c8"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Applications/EfiLoader/StorageDiagnostics.h",
+      "sha256": "bef6adbf6eac5baeebcf5196b8a38e77fded8aa9de3ca89c5a632954ff09dad2"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/begonia.dec",
+      "sha256": "063890845ebf9abf156b2cf059fe27f0b10c1e73a7986882eef7681b85b46923"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/begonia.dsc",
+      "sha256": "1ce2e39f805bb4a15e52c2cc41657f21ff7f870333fbe47d4cb85068596f8a33"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/begonia.fdf",
+      "sha256": "5d7760f86722440a3ff1363153f4e7e77b344db0e18311c8dfa8548e1fc8041a"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/DeviceBuild.py",
+      "sha256": "bbc6192f635fc0260aba698423084f06bd100f2ffb589d4fe87b442fc875e534"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/FrameBufferDxe/FrameBuffer.c",
+      "sha256": "016ea1c9321c08fefd27ed8f385da743f59e020c8695cca2ea434900456cf67e"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/FrameBufferDxe/FrameBufferDxe.inf",
+      "sha256": "5eced7cd1ad1125efac415a941437cd6b42449189ca891c79c4d2120fe9ae57e"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/SdCardDxe/SdCardDxe.c",
+      "sha256": "c65de101c3dee1c882bf38a56ac1c461ac762d8e5a043d768a54d9c117868716"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/SdCardDxe/SdCardDxe.inf",
+      "sha256": "ce24ac824f3c50e0dfd21cea3b86afbc09bfadfb0904f276b72d2e63e29fffe9"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/SdCardDxe/SdPower.c",
+      "sha256": "0673760aeb9a1a2892d20f4c624fd396bf445f1b32221bbda75b4c59a4b802ed"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/SdCardDxe/SdStatus.h",
+      "sha256": "4f5cb4d79b9126cf9ccf04a023d4eb84a0eb1196227ad0e3a1aed74dc572757a"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/SdCardDxe/SOURCES.md",
+      "sha256": "f71b61dc37d1a1e001369703d62d26e3fd082ebe896c5d6ee276479c93b7b374"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsHostDxe/UfsHostDxe.c",
+      "sha256": "86e3df4e29ac6d703e0a9a66f097b01c444fe74926fd97f8e91137fb91ad746c"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsHostDxe/UfsHostDxe.inf",
+      "sha256": "50d0bffdb38d452cc3e18ec5d796b97401989d8b84875f09f9835652420a41dc"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/ComponentName.c",
+      "sha256": "fb3690c7cc616cd5920f86e3007c7bd4f8c5847d0b1426b120d0a5f98d50f492"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/ReadOnlyModeSense.h",
+      "sha256": "96a53ef4dfac33db28f5c28c361713698b92a28083ef010ac3a05152ce8a9bc2"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsDevConfigProtocol.c",
+      "sha256": "08099f51eb00bf75be12f0fcc5c0fbbe531175709b208d93c9b04332cf17afc9"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThru.c",
+      "sha256": "5f045ae34451a5ff05abec1e40a990d9eb79a3d4e18d68fd706b3863e6b60db5"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThru.h",
+      "sha256": "665e9fab9bc3a24d489efb6b940384992c45b5349a0e1489e90e570376e66d15"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThru.uni",
+      "sha256": "1c7b5448ca79e93385e75feac3077cefdcb57e10825ed2e6352897c0fd892f06"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThruDxe.inf",
+      "sha256": "d1d3412636c23089509c40d789e0553d87b2f066a1c4def6bf5d01f64f69db45"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThruExtra.uni",
+      "sha256": "95c10fed54042ac2b33fd03a23f77fb24b51c59c97e1a42f349b8e118cba164b"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Drivers/UfsReadOnlyPassThruDxe/UfsPassThruHci.c",
+      "sha256": "c285112afa9ab2139d4bf57c3242db5ca207d884e38068ea9f7da57b18fa0103"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Include/APRIORI.inc",
+      "sha256": "096b56a85d03bbef3f02fa7e241bb137061518b6de1dd2260187e4c39b3b8ae5"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Include/DXE.inc",
+      "sha256": "2a93a9086599ba04612a2b9566c94a680df959120faa9fd54873fd0dc0744f82"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Include/Library/BegoniaBootMemory.h",
+      "sha256": "5fbe9801329ac410bcaef43f7709f6b45fddda7f5fd2799190064ac10c91439f"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Include/Library/BegoniaDisplayLib.h",
+      "sha256": "0d426e9ab0871c378b8db59f868b14e0002a2b22dddc1e49af0673889e8017bc"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/BegoniaDisplayLib/BegoniaDisplayLib.c",
+      "sha256": "3b458b67f93c1f2ca21876f72e4670a2a3df04d8a5aa18893fec6f91113b22b7"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/BegoniaDisplayLib/BegoniaDisplayLib.inf",
+      "sha256": "126b8be14927109fc7fd87458dd431a1fed256548317e328100b5fe0398c46a8"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/FrameBufferSerialPortLib/Console.c",
+      "sha256": "2dde886357769f69307cc3720df79799a70b35c61880997b18b0c2a940d10e2d"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/FrameBufferSerialPortLib/Font.h",
+      "sha256": "7749b211129f6f669f53fd9ee16b8e8dc9464aad41ba1bb6f7ce9b45c4eb2f1d"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/FrameBufferSerialPortLib/FrameBufferSerialPortLib.inf",
+      "sha256": "702bbb5f023676612aef99b08ec585dc7934d365cb2facf42c0de6b31687e5db"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/KeypadDeviceLib/KeypadDeviceLib.c",
+      "sha256": "c95c0fc0a9c021ccbab58df2a7e6be5dfeeb373b9c1ab228e14471207bbaa867"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/KeypadDeviceLib/KeypadDeviceLib.inf",
+      "sha256": "302cecc9e133dfbd515c00bbd1a92e4364d3cbab57797a685f1d29abe86e241b"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/MemoryMapLib/BootMemory.c",
+      "sha256": "940deb9f65c47c717da2fd2fe38199f36189e66f7644cb65fb8e0bf1017908df"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/MemoryMapLib/MemoryMapLib.c",
+      "sha256": "9728a4b9d422b50156b21b868ea87db85b797caa7bac0c11b30c8357cd360599"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/MemoryMapLib/MemoryMapLib.inf",
+      "sha256": "4dbe8b820bb53101ddd189a038e1e3da8664968058f797cbf3c37629a0661fb8"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/PlatformBootOptionsLib/PlatformBootOptionsLib.c",
+      "sha256": "6db3ced6fa5c3380ea5a486ea400aab09c4969b1e2b39dd586541b329d8efe3f"
+    },
+    {
+      "path": "Platforms/Xiaomi/begoniaPkg/Library/PlatformBootOptionsLib/PlatformBootOptionsLib.inf",
+      "sha256": "8770b39c9482793ce059093b34fd5f1b3587a69b6ac029b2c5d6c67c85daedcd"
+    },
+    {
+      "path": "Resources/Configs/begonia.toml",
+      "sha256": "4312cbfbca4800cac0774b44f1947df19298fb9f257506723c7e21bfba701a93"
+    },
+    {
+      "path": "Resources/DTBs/begonia.dtb",
+      "sha256": "21c45694cee36f8a4235e75b48fb5a2918b138860a339abcbb1abbc3f090021b"
+    },
+    {
+      "path": "Silicon/MediaTek/MediaTekPkg/Drivers/MsdcDxe/MsdcDxe.c",
+      "sha256": "1bb23b0cfeb3ff14bd8b5baa41de2293b5f40d2a2387b88578e55588ecfddfac"
+    },
+    {
+      "path": "Silicon/MediaTek/MediaTekPkg/Drivers/MT6359PmicDxe/MT6359PmicDxe.c",
+      "sha256": "097f6b6447e3c48d7f1772bd99b1933c7e3789520dbff67bf8b80e55bdac2db5"
+    },
+    {
+      "path": "Silicon/MediaTek/MediaTekPkg/Drivers/MT6359PmicDxe/MT6359PmicDxe.inf",
+      "sha256": "0629c9832165146818e27abb9022e483a8e0fb95c5a8b82aa6a124628e911671"
+    },
+    {
+      "path": "Silicon/MediaTek/MediaTekPkg/Drivers/PmicWrapperDxe/PmicWrapperDxe.c",
+      "sha256": "8d4135d4602be0d8db453f197e11b73ac1857e5b08b8ab334762a448434ce48e"
+    },
+    {
+      "path": "Silicon/MediaTek/MediaTekPkg/MediaTekPkg.dsc.inc",
+      "sha256": "cf7543a57229c26daeb82db1bd0b8c44f5689646e39ac96a36ba2a2d45099f74"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/ClockImplLib/ClockImplLib.c",
+      "sha256": "5d76ef0b392edab43e3d14752c5f8729acb5381cd5d2d14d182851364e4fc95a"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/ClockImplLib/ClockImplLib.inf",
+      "sha256": "1676c5c4e284a71f9fe1332eec18da15cac9d175608f3d020b9d4db38be9d9dd"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/GpioImplLib/GpioImplLib.c",
+      "sha256": "019f3f5f2eb00b29bb3a57945ada655bf8efebc909815f646477f6970ce1c6ea"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/GpioImplLib/GpioImplLib.inf",
+      "sha256": "6b4c0733465cb4adbb2eb71168a4533937e6fceee88227caa3b8eb75143166ef"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/MsdcImplLib/MsdcImplLib.c",
+      "sha256": "9baeb795c7a90d4ecdab6ae8d804054a5d0eac3a9d0b4a7f93f8f232e1fc4e01"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/MsdcImplLib/MsdcImplLib.inf",
+      "sha256": "0bc15bbbd6b3273e45fde23e0d3cf73343aea161ad50ce36aefe1bdedf9907cb"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PlatformSecLib/AArch64/PlatformHelper.S",
+      "sha256": "6d3a6155c34f893d92f4e1a5367f38f83971fdb5306efbca8641aec1b4076429"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PlatformSecLib/PlatformRegisters.h",
+      "sha256": "ac8c966956b77d22de12ca43b3b654ba90ae949f0bb16fe239a48e5b0d967d1f"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PlatformSecLib/PlatformSec.c",
+      "sha256": "b34ebbf3b00fd762883566e48352eb42c27a27a2dbad0d766a960d063f58f27f"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PlatformSecLib/PlatformSecLib.inf",
+      "sha256": "1e29ec96ba01683dc8ec435eac9f505025d675477975b93a043cd9d938331e38"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PmicWrapperImplLib/PmicWrapperImplLib.c",
+      "sha256": "36b49aec7343ffcb7dcc01364dbcb0ea6d2565bbc0f86407997666914c8f9cdc"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/Library/PmicWrapperImplLib/PmicWrapperImplLib.inf",
+      "sha256": "f29d6d3aab2b40ac64f60c777f1d8642a645292e97a98cfb7f46f33153fc7bb0"
+    },
+    {
+      "path": "Silicon/MediaTek/MT6785Pkg/MT6785Pkg.dsc.inc",
+      "sha256": "2c38fdacf02e9cca76a68784f475abae0cc96407f3d2c727342ca579a2ffcbae"
+    },
+    {
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MsBootOptionsLib/MsBootOptionsLib.c",
+      "sha256": "0a019b939446abf192820a70f0322da5c8bbdd1974dca8d9f1cfc3e8ffab2e88"
+    },
+    {
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MsBootOptionsLib/MsBootOptionsLib.inf",
+      "sha256": "bed25c2ba58fbf077cec3786431424b51d10ac1666add960c4d368399fce0f71"
+    },
+    {
+      "path": "Silicon/Silicium/SiliciumPkg/Sec/Sec.c",
+      "sha256": "9b712585fc596ee3c0a81065b25f26b3dc67f94b3357c9539349dee8bd409e68"
+    },
+    {
+      "path": "Silicon/Silicium/SiliciumPkg/SiliciumPkg.dec",
+      "sha256": "1421d1b355737c155cd595fa2c8a5367bc0e1ec0ca61d618810847bddc4e43a2"
+    }
+  ],
+  "mu_basecore_changed_files": [
+    "ArmPkg/Library/ArmGenericTimerPhyCounterLib/ArmGenericTimerPhyCounterLib.c",
+    "ArmPkg/Library/ArmGenericTimerPhyCounterLib/ArmGenericTimerPhyCounterLib.inf",
+    "ArmPkg/Library/ArmGenericTimerVirtCounterLib/ArmGenericTimerVirtCounterLib.c",
+    "ArmPkg/Library/ArmGenericTimerVirtCounterLib/ArmGenericTimerVirtCounterLib.inf",
+    "MdeModulePkg/Application/BootManagerMenuApp/BootManagerMenu.c",
+    "MdeModulePkg/Application/BootManagerMenuApp/BootManagerMenu.h",
+    "MdeModulePkg/Bus/Scsi/ScsiDiskDxe/ScsiDisk.c",
+    "MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBus.h",
+    "MdeModulePkg/Core/Dxe/Mem/Page.c",
+    "SecurityPkg/Library/AuthVariableLib/AuthService.c",
+    "SecurityPkg/Library/AuthVariableLib/AuthVariableLib.inf"
+  ],
+  "mu_basecore_patch_sha256": "c2d7b720134f3133153e8d43d797e3644904f307f6a1500e3203afbf8502dc5c"
+}

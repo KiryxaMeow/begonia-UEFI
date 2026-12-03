@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = BegoniaAcpiTables
+  FILE_GUID = D78204BB-73B8-5582-9B20-94156A97DD67
+  MODULE_TYPE = USER_DEFINED
+  VERSION_STRING = 1.0
+
+[Binaries]
+  ASL|APIC.aml
+  ASL|DSDT.aml
+  ASL|FACP.aml
+  ASL|GTDT.aml

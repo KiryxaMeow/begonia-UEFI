@@ -1,0 +1,14 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = BegoniaDisplayLib
+  FILE_GUID = 9AB162D1-9A41-4650-91B4-45BE3E0060F9
+  MODULE_TYPE = BASE
+  VERSION_STRING = 0.2
+  LIBRARY_CLASS = BegoniaDisplayLib
+[Sources]
+  BegoniaDisplayLib.c
+[Packages]
+  MdePkg/MdePkg.dec
+  begoniaPkg/begonia.dec
+[LibraryClasses]
+  IoLib

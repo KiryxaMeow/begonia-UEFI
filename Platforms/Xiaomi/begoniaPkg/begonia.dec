@@ -1,0 +1,11 @@
+[Defines]
+  DEC_SPECIFICATION = 0x00010005
+  PACKAGE_NAME = begoniaPkg
+  PACKAGE_GUID = B22AD75B-718C-4A87-919A-B2F3E4A4A927
+  PACKAGE_VERSION = 0.2
+
+[Includes]
+  Include
+
+[LibraryClasses]
+  BegoniaDisplayLib|Include/Library/BegoniaDisplayLib.h

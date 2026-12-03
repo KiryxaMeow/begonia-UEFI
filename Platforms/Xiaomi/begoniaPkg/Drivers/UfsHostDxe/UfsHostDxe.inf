@@ -1,0 +1,25 @@
+[Defines]
+  INF_VERSION = 0x0001001B
+  BASE_NAME = BegoniaUfsHostDxe
+  FILE_GUID = 79E3280E-C542-4191-8379-E8B36A994205
+  MODULE_TYPE = DXE_DRIVER
+  ENTRY_POINT = UfsHostEntry
+[Sources]
+  UfsHostDxe.c
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  DebugLib
+  BaseLib
+  IoLib
+  DmaLib
+[Protocols]
+  gEfiDevicePathProtocolGuid
+  gEdkiiUfsHostControllerProtocolGuid
+  gEdkiiUfsHcPlatformProtocolGuid
+[Depex]
+  gEfiCpuArchProtocolGuid

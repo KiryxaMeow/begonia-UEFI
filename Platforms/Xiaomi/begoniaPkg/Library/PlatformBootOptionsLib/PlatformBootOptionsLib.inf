@@ -1,0 +1,15 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = BegoniaBootOptionsLib
+  FILE_GUID = 1E006489-38CD-4F54-9E44-4970AF4E88D2
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS = PlatformBootOptionsLib|DXE_DRIVER
+[Sources]
+  PlatformBootOptionsLib.c
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  SiliciumPkg/SiliciumPkg.dec
+[LibraryClasses]
+  MemoryAllocationLib
