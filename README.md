@@ -8,7 +8,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 **SoC:** MediaTek MT6785  
 **Port by:** KiryxaMeow (aka KiryxaTipa)
 
-**Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed
+**Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed · ⚠️ Problematic
 
 <table>
 <thead><tr><th>UEFI status</th></tr></thead>
@@ -48,7 +48,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 <thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
 <tbody>
 <tr><td>Display</td><td></td><td align="center">✅</td></tr>
-<tr><td>CPU</td><td></td><td align="center">❔</td></tr>
+<tr><td>CPU</td><td></td><td align="center">⚠️ (One core only) </td></tr>
 <tr><td>Touchscreen</td><td></td><td align="center">❌</td></tr>
 <tr><td>Internal Storage</td><td></td><td align="center">❌</td></tr>
 <tr><td>Side Buttons</td><td></td><td align="center">❌</td></tr>
