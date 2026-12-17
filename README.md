@@ -1,14 +1,14 @@
-# Project Silicium — Redmi Note 8 Pro
+# Project Bromine — Redmi Note 8 Pro
 
 <img align="right" width="220" src="https://i01.appmifile.com/webfile/globalimg/7/980818E6-5BF7-2ACB-8EA4-EE4CE145B40F.png" alt="Xiaomi Redmi Note 8 Pro — front and rear views">
 
-UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
+UEFI (Project Bromine) port for **Xiaomi Redmi Note 8 Pro**.
 
 **Codename:** `begonia`  
 **SoC:** MediaTek MT6785  
 **Port by:** KiryxaMeow (aka KiryxaTipa)
 
-**Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed
+**Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed · ⚠️ Problematic
 
 <table>
 <thead><tr><th>UEFI status</th></tr></thead>
@@ -48,7 +48,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 <thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
 <tbody>
 <tr><td>Display</td><td></td><td align="center">✅</td></tr>
-<tr><td>CPU</td><td></td><td align="center">❔</td></tr>
+<tr><td>CPU</td><td></td><td align="center">⚠️ (One core only) </td></tr>
 <tr><td>Touchscreen</td><td></td><td align="center">❌</td></tr>
 <tr><td>Internal Storage</td><td></td><td align="center">❌</td></tr>
 <tr><td>Side Buttons</td><td></td><td align="center">❌</td></tr>
@@ -95,5 +95,6 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 8 Pro**.
 </table>
 
 ---
-
+Bromine is based on Project Silicium
+---
 meow :>
